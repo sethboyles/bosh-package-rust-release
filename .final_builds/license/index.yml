@@ -1,0 +1,6 @@
+builds:
+  eefa533b44473426f0d39cb7de4a5de1342863955201ca83ddaefe4a0c96d174:
+    version: eefa533b44473426f0d39cb7de4a5de1342863955201ca83ddaefe4a0c96d174
+    blobstore_id: 180ff2c9-3693-4a09-68ea-b15097d21a67
+    sha1: sha256:07b1af7b25a0fe65fc90bd84407cf81fbfea4c8df1a13f237fc89b673a6f2a3c
+format-version: "2"

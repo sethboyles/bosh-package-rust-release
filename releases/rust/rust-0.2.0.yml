@@ -1,0 +1,22 @@
+name: rust
+version: 0.2.0
+commit_hash: a9ededd
+uncommitted_changes: false
+jobs:
+- name: rust-1-test
+  version: e8455e12b6a69db59ee756c4946f4bbd4fbd8fdb9f4b0c33d14e06e65f2f9e7f
+  fingerprint: e8455e12b6a69db59ee756c4946f4bbd4fbd8fdb9f4b0c33d14e06e65f2f9e7f
+  sha1: sha256:4fb57b9c9fdc6a6931d49e4266d6dbcc52d9a7d7152c5e218dcd6d6b0b7d9aa2
+  packages:
+  - rust-1-linux
+packages:
+- name: rust-1-linux
+  version: 47068b5f058a62c0dda3f12efa3384ca86def658648b681b12bfb1ac15575e96
+  fingerprint: 47068b5f058a62c0dda3f12efa3384ca86def658648b681b12bfb1ac15575e96
+  sha1: sha256:b371e990b669b7bae01603d4325f2a460b84edc7d2de893f3ed98ff79b46936a
+  dependencies: []
+license:
+  version: eefa533b44473426f0d39cb7de4a5de1342863955201ca83ddaefe4a0c96d174
+  fingerprint: eefa533b44473426f0d39cb7de4a5de1342863955201ca83ddaefe4a0c96d174
+  sha1: sha256:07b1af7b25a0fe65fc90bd84407cf81fbfea4c8df1a13f237fc89b673a6f2a3c
+no_compression: false
